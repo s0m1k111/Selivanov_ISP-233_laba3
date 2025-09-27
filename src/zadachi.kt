@@ -37,6 +37,7 @@ fun main() {
     val otzivi = listOf("Ты крутой", "Супер")
     print("Напиши свое имя: ")
     val name = readLine()
+    print("")
 
     print("Вопрос 1: ты лол или кек")
     val pervoe = readLine()
